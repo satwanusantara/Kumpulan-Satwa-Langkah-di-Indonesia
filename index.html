@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- GANTI JUDUL TAB BROWSER DI SINI -->
+  <title>Satwa Nusantara</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5ed;
+      color: #263c31;
+      line-height: 1.7;
+    }
+
+    nav {
+      background: #214d3b;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 20px;
+    }
+
+    nav a:hover {
+      background: #46785c;
+    }
+
+    /* BACKGROUND FOTO TANPA TULISAN */
+    .hero {
+      height: 330px;
+      background-image: url("assets/img/background-satwa.jpg");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      margin: 22px 0;
+      padding: 24px;
+      border-radius: 15px;
+      box-shadow: 0 4px 14px #00000010;
+    }
+
+    h1, h2, h3 {
+      color: #214d3b;
+      line-height: 1.3;
+    }
+
+    .sambutan {
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 16px;
+    }
+
+    .satwa {
+      border: none;
+      border-radius: 12px;
+      padding: 0;
+      background: #f1f5ef;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      color: #214d3b;
+    }
+
+    .satwa img {
+      display: block;
+      width: 100%;
+      height: 145px;
+      object-fit: cover;
+    }
+
+    .satwa strong,
+    .satwa span {
+      display: block;
+      padding: 5px 10px;
+    }
+
+    .satwa:hover {
+      outline: 3px solid #d5b76a;
+    }
+
+    .pilihan {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 15px;
+    }
+
+    .pilihan a {
+      display: block;
+      padding: 20px;
+      border-radius: 12px;
+      background: #eaf1e8;
+      color: #214d3b;
+      text-decoration: none;
+    }
+
+    .pilihan a:hover {
+      background: #dce9d9;
+    }
+
+    .item {
+      padding: 14px;
+      margin: 12px 0;
+      border-left: 5px solid #d5b76a;
+      background: #f8f8f2;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #214d3b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        height: 230px;
+      }
+
+      main {
+        padding: 10px;
+      }
+
+      section {
+        padding: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MENU NAVIGASI WEBSITE -->
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#satwa">Kenali Satwa</a>
+    <a href="#ancaman">Kenapa Terancam?</a>
+    <a href="#lestarikan">Lestarikan</a>
+    <a href="#referensi">Fakta & Bacaan</a>
+  </nav>
+
+  <!-- BAGIAN BACKGROUND FOTO TANPA TULISAN -->
+  <div class="hero" aria-label="Foto latar belakang satwa Indonesia"></div>
+
+  <main>
+
+    <!-- BAGIAN 1: JUDUL DAN KATA SAMBUTAN -->
+    <section id="beranda" class="sambutan">
+
+      <h1>20 Satwa Langkah di Indonesia</h1>
+
+      <p>
+        Halo Sahabat Pecinta Satwa! 
+        kalian udah tau hewan-hewan langkah ini belum? yukk lihat satwa langkah apa saja yang di miliki Indonesia.
+      </p>
+
+    </section>
+
+
+    <!-- BAGIAN 2: KUMPULAN FOTO SATWA DAN AUDIO -->
+    <section id="satwa">
+
+      <h2>20 Satwa Langkah di Indonesia</h2>
+
+      <p>
+        GANTI TEKS PENGANTAR SEBELUM FOTO SATWA DI SINI.
+      </p>
+
+      <div class="grid">
+
+        <!-- SATWA 1 -->
+        <button class="satwa" onclick="putar('audio1')">
+          <img src="assets/img/komodo.jpg" alt="Komodo">
+          <strong>NAMA SATWA 1</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 1</span>
+        </button>
+
+        <!-- SATWA 2 -->
+        <button class="satwa" onclick="putar('audio2')">
+          <img src="assets/img/orangutan.jpg" alt="Orangutan">
+          <strong>NAMA SATWA 2</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 2</span>
+        </button>
+
+        <!-- SATWA 3 -->
+        <button class="satwa" onclick="putar('audio3')">
+          <img src="assets/img/harimau-sumatra.jpg" alt="Harimau Sumatra">
+          <strong>NAMA SATWA 3</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 3</span>
+        </button>
+
+        <!-- SATWA 4 -->
+        <button class="satwa" onclick="putar('audio4')">
+          <img src="assets/img/badak-jawa.jpg" alt="Badak Jawa">
+          <strong>NAMA SATWA 4</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 4</span>
+        </button>
+
+        <!-- SATWA 5 -->
+        <button class="satwa" onclick="putar('audio5')">
+          <img src="assets/img/jalak-bali.jpg" alt="Jalak Bali">
+          <strong>NAMA SATWA 5</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 5</span>
+        </button>
+
+        <!-- SATWA 6 -->
+        <button class="satwa" onclick="putar('audio6')">
+          <img src="assets/img/penyu-sisik.jpg" alt="Penyu Sisik">
+          <strong>NAMA SATWA 6</strong>
+          <span>GANTI DESKRIPSI SINGKAT SATWA 6</span>
+        </button>
+
+      </div>
+
+      <!-- HUBUNGAN FOTO DENGAN AUDIO -->
+      <audio id="audio1" src="assets/audio/komodo.mp3"></audio>
+      <audio id="audio2" src="assets/audio/orangutan.mp3"></audio>
+      <audio id="audio3" src="assets/audio/harimau-sumatra.mp3"></audio>
+      <audio id="audio4" src="assets/audio/badak-jawa.mp3"></audio>
+      <audio id="audio5" src="assets/audio/jalak-bali.mp3"></audio>
+      <audio id="audio6" src="assets/audio/penyu-sisik.mp3"></audio>
+
+    </section>
+
+
+    <!-- BAGIAN 3: DUA PILIHAN PEMBAHASAN -->
+    <section>
+
+      <h2>20 Satwa Langkah di Indonesia</h2>
+
+      <div class="pilihan">
+
+        <a href="#ancaman">
+          <h3>Kenapa Mereka Terancam?</h3>
+          <p>GANTI DESKRIPSI SINGKAT TENTANG ANCAMAN SATWA.</p>
+        </a>
+
+        <a href="#lestarikan">
+          <h3>Yuk, Lestarikan dan Lindungi!</h3>
+          <p>GANTI DESKRIPSI SINGKAT TENTANG PELESTARIAN SATWA.</p>
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- BAGIAN 4: KENAPA MEREKA TERANCAM -->
+    <section id="ancaman">
+
+      <h2>Kenapa Mereka Terancam?</h2>
+
+      <p>
+        GANTI PARAGRAF PEMBUKA PEMBAHASAN ANCAMAN SATWA DI SINI.
+      </p>
+
+      <div class="item">
+        <h3>GANTI JUDUL ANCAMAN 1</h3>
+        <p>GANTI PENJELASAN ANCAMAN 1 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL ANCAMAN 2</h3>
+        <p>GANTI PENJELASAN ANCAMAN 2 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL ANCAMAN 3</h3>
+        <p>GANTI PENJELASAN ANCAMAN 3 DI SINI.</p>
+      </div>
+
+      <p>
+        GANTI PARAGRAF KESIMPULAN PEMBAHASAN ANCAMAN DI SINI.
+      </p>
+
+    </section>
+
+
+    <!-- BAGIAN 5: YUK, LESTARIKAN DAN LINDUNGI -->
+    <section id="lestarikan">
+
+      <h2>Yuk, Lestarikan dan Lindungi!</h2>
+
+      <p>
+        GANTI PARAGRAF PEMBUKA TENTANG PENTINGNYA PELESTARIAN.
+      </p>
+
+      <div class="item">
+        <h3>GANTI JUDUL CARA PELESTARIAN 1</h3>
+        <p>GANTI PENJELASAN CARA PELESTARIAN 1 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL CARA PELESTARIAN 2</h3>
+        <p>GANTI PENJELASAN CARA PELESTARIAN 2 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL CARA PELESTARIAN 3</h3>
+        <p>GANTI PENJELASAN CARA PELESTARIAN 3 DI SINI.</p>
+      </div>
+
+      <p>
+        GANTI KALIMAT AJAKAN DAN PENUTUP TENTANG PELESTARIAN SATWA.
+      </p>
+
+    </section>
+
+
+    <!-- BAGIAN 6: FAKTA UNIK -->
+    <section id="referensi">
+
+      <h2>GANTI JUDUL BAGIAN FAKTA UNIK DI SINI</h2>
+
+      <p>
+        GANTI PARAGRAF PEMBUKA FAKTA UNIK SATWA INDONESIA.
+      </p>
+
+      <div class="item">
+        <h3>GANTI JUDUL FAKTA UNIK 1</h3>
+        <p>GANTI ISI FAKTA UNIK 1 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL FAKTA UNIK 2</h3>
+        <p>GANTI ISI FAKTA UNIK 2 DI SINI.</p>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL FAKTA UNIK 3</h3>
+        <p>GANTI ISI FAKTA UNIK 3 DI SINI.</p>
+      </div>
+
+
+      <!-- REKOMENDASI BUKU -->
+      <h2>GANTI JUDUL REKOMENDASI BUKU DI SINI</h2>
+
+      <div class="item">
+        <h3>GANTI JUDUL BUKU 1</h3>
+        <p>GANTI NAMA PENULIS, PENERBIT, DAN DESKRIPSI BUKU.</p>
+        <a href="GANTI_DENGAN_LINK_BUKU_1">Lihat buku</a>
+      </div>
+
+      <div class="item">
+        <h3>GANTI JUDUL BUKU 2</h3>
+        <p>GANTI NAMA PENULIS, PENERBIT, DAN DESKRIPSI BUKU.</p>
+        <a href="GANTI_DENGAN_LINK_BUKU_2">Lihat buku</a>
+      </div>
+
+
+      <!-- DAFTAR SUMBER RUJUKAN -->
+      <h2>Daftar Sumber Rujukan</h2>
+
+      <p>
+        GANTI PARAGRAF PENGANTAR DAFTAR SUMBER RUJUKAN.
+      </p>
+
+      <div class="item">
+        <p>
+          NAMA SUMBER 1 —
+          <a href="GANTI_DENGAN_LINK_SUMBER_1">Buka sumber</a>
+        </p>
+      </div>
+
+      <div class="item">
+        <p>
+          NAMA SUMBER 2 —
+          <a href="GANTI_DENGAN_LINK_SUMBER_2">Buka sumber</a>
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <!-- GANTI TEKS PENUTUP WEBSITE DI SINI -->
+    Satwa Nusantara — Kenali, Dengarkan, Lestarikan.
+  </footer>
+
+
+  <!-- KODE AGAR FOTO BISA MEMUTAR AUDIO -->
+  <script>
+    function putar(id) {
+      const semuaAudio = document.querySelectorAll("audio");
+
+      semuaAudio.forEach(function(audio) {
+        audio.pause();
+        audio.currentTime = 0;
+      });
+
+      const audio = document.getElementById(id);
+
+      if (audio) {
+        audio.play().catch(function() {
+          alert("Audio belum bisa diputar. Periksa nama dan lokasi file audio.");
+        });
+      }
+    }
+  </script>
+
+</body>
+</html>
