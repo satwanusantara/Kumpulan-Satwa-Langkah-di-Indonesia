@@ -430,5 +430,40 @@ main {
 
   .text-section {
     margin-bottom: 48px;
+  } 
+   /* Ukuran judul utama */
+.introduction h1 {
+  font-size: 32px;
+  line-height: 1.35;
+  margin-bottom: 24px;
+}
+
+/* Ukuran nama 20 satwa */
+.animal-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+/* Ukuran deskripsi satwa */
+.animal-card p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Penyesuaian untuk layar HP */
+@media (max-width: 560px) {
+  .introduction h1 {
+    font-size: 27px;
   }
+
+  .animal-card h2 {
+    font-size: 17px;
+  }
+
+  .animal-card p {
+    font-size: 13px;
+  }
+}
 }
