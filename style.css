@@ -720,3 +720,184 @@ footer p {
     font-size: 27px;
   }
 }
+/* ======================================
+   KARTU DESKRIPSI SATWA - ROSEWOOD
+   ====================================== */
+
+.animal-grid {
+  align-items: stretch;
+  gap: 30px 22px;
+}
+
+.animal-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 0;
+  padding: 12px;
+  background-color: #B58A87;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.animal-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  background-color: #EEE6D9;
+}
+
+/* Nama satwa */
+.animal-card .animal-info {
+  padding: 14px 3px 4px;
+}
+
+.animal-card .animal-info h2,
+.animal-card h2 {
+  margin: 0 0 9px;
+  color: #542D35;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Deskripsi satwa */
+.animal-card .animal-info p,
+.animal-card p {
+  margin: 0;
+  color: #302D28;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+/* Jika kartu menggunakan strong dan span */
+.animal-card strong {
+  display: block;
+  padding: 14px 3px 6px;
+  color: #542D35;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.animal-card span {
+  display: block;
+  padding: 0 3px 4px;
+  color: #302D28;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* ======================================
+   FAKTA UNIK - KOTAK LANDSCAPE ROSEWOOD
+   ====================================== */
+
+/* Paragraf fakta langsung di dalam bagian fakta */
+#fakta-buku > p {
+  margin: 18px 0;
+  padding: 20px 24px;
+  background-color: #B58A87;
+  color: #302D28;
+  font-size: 15px;
+  line-height: 1.85;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ======================================
+   REKOMENDASI BUKU - KOTAK LANDSCAPE
+   ====================================== */
+
+#fakta-buku .book-entry,
+#fakta-buku .book-placeholder {
+  display: block;
+  width: 100%;
+  margin: 22px 0;
+  padding: 22px 24px;
+  background-color: #B58A87;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Judul buku */
+#fakta-buku .book-entry h4,
+#fakta-buku .book-placeholder h3 {
+  margin: 0 0 12px;
+  color: #542D35;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* Deskripsi buku */
+#fakta-buku .book-entry p,
+#fakta-buku .book-placeholder p {
+  margin: 0 0 12px;
+  color: #302D28;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* Tautan buku */
+#fakta-buku .book-entry a,
+#fakta-buku .book-placeholder a {
+  color: #542D35;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+
+/* ======================================
+   TAMPILAN HP
+   ====================================== */
+
+@media (max-width: 600px) {
+  .animal-grid {
+    gap: 22px 14px;
+  }
+
+  .animal-card {
+    padding: 9px;
+  }
+
+  .animal-card .animal-info {
+    padding-top: 11px;
+  }
+
+  .animal-card .animal-info h2,
+  .animal-card h2,
+  .animal-card strong {
+    font-size: 15px;
+  }
+
+  .animal-card .animal-info p,
+  .animal-card p,
+  .animal-card span {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  #fakta-buku > p {
+    padding: 16px 18px;
+    font-size: 14px;
+  }
+
+  #fakta-buku .book-entry,
+  #fakta-buku .book-placeholder {
+    margin: 18px 0;
+    padding: 18px;
+  }
+
+  #fakta-buku .book-entry h4,
+  #fakta-buku .book-placeholder h3 {
+    font-size: 18px;
+  }
+}
