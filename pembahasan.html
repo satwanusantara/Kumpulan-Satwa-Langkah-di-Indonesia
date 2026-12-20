@@ -4,9 +4,74 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#344a35">
+
   <title>Mengapa Satwa-Satwa Ini Terancam? | Satwa Nusantara</title>
+
   <link rel="stylesheet" href="style.css">
+
+  <!-- Penyesuaian khusus halaman pembahasan -->
+  <style>
+    .threat-article {
+      width: min(900px, 90%);
+      margin: 0 auto;
+      padding: 20px 0 55px;
+    }
+
+    .threat-article p {
+      margin: 0 0 25px;
+      color: var(--text, #343a2e);
+      font-size: 1rem;
+      line-height: 1.95;
+      text-align: left;
+      overflow-wrap: anywhere;
+    }
+
+    .threat-article p strong {
+      color: var(--green-dark, #344a35);
+      font-weight: 700;
+    }
+
+    .threat-article .article-intro {
+      margin-bottom: 30px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid var(--border, #dce3d1);
+    }
+
+    .threat-article .article-note {
+      margin-top: 35px;
+      padding: 22px 25px;
+      border-left: 4px solid var(--olive, #858653);
+      border-radius: 0 12px 12px 0;
+      background: var(--green-light, #e9efdf);
+    }
+
+    .threat-article .article-note p {
+      margin-bottom: 0;
+    }
+
+    .threat-article .page-end-cta {
+      margin-top: 45px;
+    }
+
+    @media (max-width: 600px) {
+      .threat-article {
+        width: 90%;
+        padding-top: 10px;
+      }
+
+      .threat-article p {
+        font-size: 0.96rem;
+        line-height: 1.85;
+        margin-bottom: 22px;
+      }
+
+      .threat-article .article-note {
+        padding: 18px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
 <header class="site-header">
@@ -14,6 +79,7 @@
     <a class="logo" href="index.html" aria-label="Satwa Nusantara - Beranda">
       <img src="./logo.jpg" alt="Logo Satwa Nusantara">
     </a>
+
     <a class="site-title" href="index.html">
       Satwa Nusantara <span aria-hidden="true">✿</span>
     </a>
@@ -22,7 +88,9 @@
   <nav aria-label="Navigasi utama">
     <a class="nav-link" href="index.html">Beranda</a>
     <a class="nav-link" href="satwa.html">20 Kumpulan Satwa</a>
-    <a class="nav-link active" href="pembahasan.html" aria-current="page">Mengapa Terancam?</a>
+    <a class="nav-link active" href="pembahasan.html" aria-current="page">
+      Mengapa Terancam?
+    </a>
     <a class="nav-link" href="lestarikan.html">Yuk Lestarikan</a>
     <a class="nav-link" href="fakta.html">Fakta &amp; Bacaan</a>
   </nav>
@@ -35,16 +103,15 @@
 
 <main>
 
-  <!-- JUDUL HALAMAN -->
   <div class="page-banner short-banner">
     <img src="./kumpulansatwa.jpeg" alt="Kumpulan satwa Indonesia">
 
     <div class="banner-overlay">
       <p class="eyebrow">02 / PAHAMI ANCAMANNYA</p>
+
       <h1>MENGAPA SATWA-SATWA INI TERANCAM?</h1>
-      <p>
-        Memahami ancaman adalah langkah awal untuk ikut melindungi mereka.
-      </p>
+
+      <p>Memahami ancaman adalah langkah awal untuk ikut melindungi mereka.</p>
     </div>
   </div>
 
@@ -59,263 +126,199 @@
     </p>
   </section>
 
-  <!-- KARTU PENYEBAB SATWA TERANCAM -->
-  <section id="ancaman" class="content-grid threat-grid"
-           aria-label="Pembahasan ancaman satwa">
+  <article id="ancaman" class="threat-article">
 
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Gambaran Umum</h3>
+    <div class="article-intro">
       <p>
-        Satwa liar di Indonesia dan sekitarnya saat ini menghadapi
-        tekanan besar akibat aktivitas manusia.
+        <strong>Gambaran Umum.</strong>
+        Satwa liar di Indonesia dan sekitarnya saat ini menghadapi tekanan
+        besar akibat aktivitas manusia.
       </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Anjing Ajag</h3>
-      <p>
-        Menurut IUCN, populasi ajag dewasa di habitat alaminya
-        diperkirakan tidak lebih dari 2.500 ekor dan terus menurun.
-        Penyebabnya adalah berkurangnya habitat dan populasi mangsa,
-        serta perburuan karena kematian ternak yang diduga disebabkan
-        ajag. Berdasarkan Peraturan Menteri LHK No. P20 Tahun 2018,
-        ajag termasuk satwa dilindungi di Indonesia.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Binturong</h3>
-      <p>
-        Binturong terancam punah karena diburu untuk diambil kulit,
-        daging, dan bagian tubuh lainnya yang dipercaya berkhasiat,
-        selain karena perdagangan ilegal, mitos yang keliru,
-        dan hilangnya habitat.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kucing Kuwuk</h3>
-      <p>
-        Kucing kuwuk masuk kategori Risiko Rendah (Least Concern)
-        menurut IUCN Red List. Meski begitu, populasinya di beberapa
-        daerah menurun drastis akibat perburuan dan perdagangan ilegal.
-        Banyak orang mengira hewan ini cocok dijadikan peliharaan,
-        padahal kucing ini dilindungi undang-undang dan tidak boleh
-        ditangkap, diperdagangkan, atau dipelihara.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Pari Gergaji Lancip</h3>
-      <p>
-        Di perairan, pari gergaji lancip berstatus Kritis
-        (Critically Endangered) karena sering tertangkap jaring nelayan
-        dan kehilangan habitat di pesisir dan muara.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Duyung</h3>
-      <p>
-        Duyung juga terancam oleh perburuan daging, kulit, lemak,
-        tulang, dan giginya. Mitos tentang khasiat air mata duyung
-        ikut mendorong perburuan, sementara kerusakan padang lamun
-        memperparah keadaan.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Codot Talaud</h3>
-      <p>
-        Codot talaud menghadapi fragmentasi hutan akibat pemanenan
-        kayu dan perburuan untuk pangan dan obat. Kelelawar pemakan
-        buah memang lazim dijual di pasar tradisional Sulawesi, dan
-        hingga kini belum ada data terbaru tentang jumlah codot talaud
-        yang tersisa.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Gambaran Umum</h3>
-      <p>Ancaman serupa dialami berbagai satwa lain.</p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Namdur Jambul-Emas</h3>
-      <p>
-        Namdur jambul-emas terancam oleh hilangnya habitat akibat
-        pembukaan lahan pertanian, penebangan pohon, dan pembangunan
-        wilayah.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Monyet Dare</h3>
-      <p>
-        Monyet dare berkembang biak lambat karena betina baru
-        melahirkan pada usia sekitar 5 tahun dan hanya satu anak
-        per kelahiran. Alih fungsi lahan dan kerusakan hutan Sulawesi,
-        termasuk di Karaenta dan Taman Nasional Bantimurung Bulusaraung,
-        mengurangi ruang hidupnya.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kodok Merah</h3>
-      <p>
-        Kodok merah sangat bergantung pada lingkungan yang stabil.
-        Ia terancam pembalakan liar, alih fungsi lahan, perubahan iklim,
-        polusi air dari pertanian, dan penyakit jamur chytridiomycosis.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Rusa Bawean</h3>
-      <p>
-        Rusa Bawean terancam oleh kerusakan habitat akibat penebangan
-        liar, perburuan liar, dan gangguan anjing liar. Ia juga rentan
-        terhadap perubahan lingkungan karena hanya hidup alami
-        di Pulau Bawean.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kareo Talaud</h3>
-      <p>
-        Burung kareo talaud diperkirakan berjumlah sekitar
-        2.350–9.560 ekor di Karakelang dan mungkin ada di pulau
-        sekitarnya. Dua area perlindungannya seluas sekitar 21.800
-        hektar tidak dikelola dengan baik dan terancam oleh perluasan
-        lahan pertanian, penebangan liar, kebakaran hutan, serta
-        penangkapan untuk dimakan. Karena itu statusnya Rentan (VU)
-        menurut IUCN Red List.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Pecuk-Ular Asia</h3>
-      <p>
-        Pecuk-ular asia turun dari Hampir Terancam (NT) pada 2004
-        menjadi Risiko Rendah (LC) pada 2024 karena populasinya
-        membaik, meski dulu terancam konversi hutan, kerusakan
-        perairan, perburuan, dan pencurian telur.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Gambaran Umum</h3>
-      <p>Beberapa satwa lain juga menghadapi tekanan serupa.</p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Cekakak Hutan Melayu</h3>
-      <p>
-        Cekakak hutan melayu berstatus Hampir Terancam (NT) karena
-        hanya hidup di hutan Greater Sunda yang deforestasinya cepat.
-        Penurunan populasinya diduga sejalan dengan hilangnya hutan,
-        dan bisa diperparah fragmentasi habitat serta pencemaran sungai
-        yang belum terkonfirmasi sebagai ancaman.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kuskus Talaud</h3>
-      <p>
-        Kuskus talaud makin sedikit karena diburu untuk dimakan atau
-        dijual diam-diam, dan hutannya menyempit akibat penebangan
-        untuk kebun, rumah, dan kayu bakar.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Maleo Beo</h3>
-      <p>
-        Maleo beo berstatus Risiko Rendah (LC) karena sebarannya
-        sangat luas. Namun masyarakat di sekitar Pegunungan Arfak
-        memanfaatkan dagingnya, dan kerusakan hutan Papua yang
-        meningkat dapat berdampak bila perburuan, penebangan, dan
-        degradasi habitat terjadi bersamaan.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Elang Alap Shikra</h3>
-      <p>
-        Elang alap shikra dapat terganggu oleh aktivitas manusia
-        di dekat sarang, perubahan hutan atau lahan, dan penangkapan
-        anak burung.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kucing Tutul</h3>
-      <p>
-        Kucing tutul berstatus Risiko Rendah (LC) menurut IUCN.
-        Namun satwa ini dilindungi hukum di Indonesia karena
-        populasinya menurun akibat hilangnya habitat dan perburuan
-        yang tidak berkelanjutan.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Burung Nuri</h3>
-      <p>
-        Burung nuri terancam oleh penebangan hutan, perburuan liar,
-        dan perdagangan ilegal.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Nuri Raja Sayap-Kuning</h3>
-      <p>
-        Nuri raja sayap kuning (Alisterus chloropterus) berbeda dengan
-        kakatua jambul kuning (Cacatua sulphurea), sehingga status
-        keterancaman keduanya tidak boleh disamakan.
-      </p>
-    </article>
-
-    <article class="content-card threat-card">
-      <span class="card-sparkle" aria-hidden="true">✦</span>
-      <h3>Kesimpulan</h3>
-      <p>
-        Secara keseluruhan, hilangnya habitat, perburuan, dan
-        perdagangan ilegal menjadi ancaman bersama, sehingga upaya
-        perlindungan dan pelestarian sangat diperlukan.
-      </p>
-    </article>
-
-  </section>
-
-  <div class="page-end-cta">
-    <span>💚</span>
-    <div>
-      <h2>Pengetahuan perlu dilanjutkan dengan aksi.</h2>
-      <p>Lihat langkah sederhana untuk mendukung pelestarian satwa.</p>
     </div>
-    <a class="pill-button" href="lestarikan.html">Yuk, lestarikan ↗</a>
-  </div>
+
+    <p>
+      <strong>Anjing Ajag.</strong>
+      Menurut IUCN, populasi ajag dewasa di habitat alaminya diperkirakan
+      tidak lebih dari 2.500 ekor dan terus menurun. Penyebabnya adalah
+      berkurangnya habitat dan populasi mangsa, serta perburuan karena
+      kematian ternak yang diduga disebabkan ajag. Berdasarkan Peraturan
+      Menteri LHK No. P20 Tahun 2018, ajag termasuk satwa dilindungi di Indonesia.
+    </p>
+
+    <p>
+      <strong>Binturong.</strong>
+      Binturong terancam punah karena diburu untuk diambil kulit, daging,
+      dan bagian tubuh lainnya yang dipercaya berkhasiat, selain karena
+      perdagangan ilegal, mitos yang keliru, dan hilangnya habitat.
+    </p>
+
+    <p>
+      <strong>Kucing Kuwuk.</strong>
+      Kucing kuwuk masuk kategori Risiko Rendah (Least Concern) menurut
+      IUCN Red List. Meski begitu, populasinya di beberapa daerah menurun
+      drastis akibat perburuan dan perdagangan ilegal. Banyak orang
+      mengira hewan ini cocok dijadikan peliharaan, padahal kucing ini
+      dilindungi undang-undang dan tidak boleh ditangkap, diperdagangkan,
+      atau dipelihara.
+    </p>
+
+    <p>
+      <strong>Pari Gergaji Lancip.</strong>
+      Di perairan, pari gergaji lancip berstatus Kritis
+      (Critically Endangered) karena sering tertangkap jaring nelayan
+      dan kehilangan habitat di pesisir dan muara.
+    </p>
+
+    <p>
+      <strong>Duyung.</strong>
+      Duyung juga terancam oleh perburuan daging, kulit, lemak, tulang,
+      dan giginya. Mitos tentang khasiat air mata duyung ikut mendorong
+      perburuan, sementara kerusakan padang lamun memperparah keadaan.
+    </p>
+
+    <p>
+      <strong>Codot Talaud.</strong>
+      Codot talaud menghadapi fragmentasi hutan akibat pemanenan kayu
+      dan perburuan untuk pangan dan obat. Kelelawar pemakan buah memang
+      lazim dijual di pasar tradisional Sulawesi, dan hingga kini belum
+      ada data terbaru tentang jumlah codot talaud yang tersisa.
+    </p>
+
+    <p>
+      <strong>Gambaran Umum.</strong>
+      Ancaman serupa dialami berbagai satwa lain.
+    </p>
+
+    <p>
+      <strong>Namdur Jambul-Emas.</strong>
+      Namdur jambul-emas terancam oleh hilangnya habitat akibat pembukaan
+      lahan pertanian, penebangan pohon, dan pembangunan wilayah.
+    </p>
+
+    <p>
+      <strong>Monyet Dare.</strong>
+      Monyet dare berkembang biak lambat karena betina baru melahirkan
+      pada usia sekitar 5 tahun dan hanya satu anak per kelahiran.
+      Alih fungsi lahan dan kerusakan hutan Sulawesi, termasuk di
+      Karaenta dan Taman Nasional Bantimurung Bulusaraung, mengurangi
+      ruang hidupnya.
+    </p>
+
+    <p>
+      <strong>Kodok Merah.</strong>
+      Kodok merah sangat bergantung pada lingkungan yang stabil. Ia
+      terancam pembalakan liar, alih fungsi lahan, perubahan iklim,
+      polusi air dari pertanian, dan penyakit jamur chytridiomycosis.
+    </p>
+
+    <p>
+      <strong>Rusa Bawean.</strong>
+      Rusa Bawean terancam oleh kerusakan habitat akibat penebangan liar,
+      perburuan liar, dan gangguan anjing liar. Ia juga rentan terhadap
+      perubahan lingkungan karena hanya hidup alami di Pulau Bawean.
+    </p>
+
+    <p>
+      <strong>Kareo Talaud.</strong>
+      Burung kareo talaud diperkirakan berjumlah sekitar 2.350–9.560
+      ekor di Karakelang dan mungkin ada di pulau sekitarnya. Dua area
+      perlindungannya seluas sekitar 21.800 hektar tidak dikelola dengan
+      baik dan terancam oleh perluasan lahan pertanian, penebangan liar,
+      kebakaran hutan, serta penangkapan untuk dimakan. Karena itu
+      statusnya Rentan (VU) menurut IUCN Red List.
+    </p>
+
+    <p>
+      <strong>Pecuk-Ular Asia.</strong>
+      Pecuk-ular asia turun dari Hampir Terancam (NT) pada 2004 menjadi
+      Risiko Rendah (LC) pada 2024 karena populasinya membaik, meski
+      dulu terancam konversi hutan, kerusakan perairan, perburuan,
+      dan pencurian telur.
+    </p>
+
+    <p>
+      <strong>Gambaran Umum.</strong>
+      Beberapa satwa lain juga menghadapi tekanan serupa.
+    </p>
+
+    <p>
+      <strong>Cekakak Hutan Melayu.</strong>
+      Cekakak hutan melayu berstatus Hampir Terancam (NT) karena hanya
+      hidup di hutan Greater Sunda yang deforestasinya cepat. Penurunan
+      populasinya diduga sejalan dengan hilangnya hutan, dan bisa
+      diperparah fragmentasi habitat serta pencemaran sungai yang
+      belum terkonfirmasi sebagai ancaman.
+    </p>
+
+    <p>
+      <strong>Kuskus Talaud.</strong>
+      Kuskus talaud makin sedikit karena diburu untuk dimakan atau dijual
+      diam-diam, dan hutannya menyempit akibat penebangan untuk kebun,
+      rumah, dan kayu bakar.
+    </p>
+
+    <p>
+      <strong>Maleo Beo.</strong>
+      Maleo beo berstatus Risiko Rendah (LC) karena sebarannya sangat luas.
+      Namun masyarakat di sekitar Pegunungan Arfak memanfaatkan dagingnya,
+      dan kerusakan hutan Papua yang meningkat dapat berdampak bila
+      perburuan, penebangan, dan degradasi habitat terjadi bersamaan.
+    </p>
+
+    <p>
+      <strong>Elang Alap Shikra.</strong>
+      Elang alap shikra dapat terganggu oleh aktivitas manusia di dekat
+      sarang, perubahan hutan atau lahan, dan penangkapan anak burung.
+    </p>
+
+    <p>
+      <strong>Kucing Tutul.</strong>
+      Kucing tutul berstatus Risiko Rendah (LC) menurut IUCN. Namun
+      satwa ini dilindungi hukum di Indonesia karena populasinya menurun
+      akibat hilangnya habitat dan perburuan yang tidak berkelanjutan.
+    </p>
+
+    <p>
+      <strong>Burung Nuri.</strong>
+      Burung nuri terancam oleh penebangan hutan, perburuan liar,
+      dan perdagangan ilegal.
+    </p>
+
+    <p>
+      <strong>Nuri Raja Sayap-Kuning.</strong>
+      Nuri raja sayap kuning (Alisterus chloropterus) berbeda dengan
+      kakatua jambul kuning (Cacatua sulphurea), sehingga status
+      keterancaman keduanya tidak boleh disamakan.
+    </p>
+
+    <p>
+      <strong>Kesimpulan.</strong>
+      Secara keseluruhan, hilangnya habitat, perburuan, dan perdagangan
+      ilegal menjadi ancaman bersama, sehingga upaya perlindungan dan
+      pelestarian sangat diperlukan.
+    </p>
+
+    <aside class="article-note">
+      <p>
+        <strong>Pengetahuan perlu dilanjutkan dengan aksi.</strong>
+        Lihat langkah sederhana untuk mendukung pelestarian satwa.
+      </p>
+    </aside>
+
+    <div class="page-end-cta">
+      <span>💚</span>
+
+      <div>
+        <h2>Pengetahuan perlu dilanjutkan dengan aksi.</h2>
+        <p>Lihat langkah sederhana untuk mendukung pelestarian satwa.</p>
+      </div>
+
+      <a class="pill-button" href="lestarikan.html">
+        Yuk, lestarikan ↗
+      </a>
+    </div>
+
+  </article>
 
 </main>
 
@@ -325,6 +328,7 @@
     <span aria-hidden="true">✦</span>
     Belajar mencintai satwa, satu langkah kecil setiap hari.
   </p>
+
   <a href="index.html">Kembali ke beranda ↑</a>
 </footer>
 
