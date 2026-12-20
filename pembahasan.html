@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -10,55 +11,149 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* Artikel tanpa kartu-kartu */
+    /* ==========================================
+       ARTIKEL SATWA NUSANTARA
+       Tata letak rapi untuk laptop, tablet, dan HP
+    ========================================== */
+
     .threat-article {
-      width: min(900px, 88%);
+      width: 100%;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 35px 0 60px;
+      padding: 38px 24px 60px;
+      box-sizing: border-box;
     }
+
+    /* Paragraf artikel */
 
     .threat-article p {
-      margin: 0 0 25px;
+      margin: 0 0 24px;
+      padding: 0;
+
       color: var(--text, #343a2e);
-      font-size: 1rem;
-      line-height: 2;
+
+      font-family: inherit;
+      font-size: 17px;
+      font-weight: 400;
+
+      line-height: 1.9;
+      letter-spacing: 0;
+      word-spacing: normal;
+
       text-align: justify;
       text-justify: inter-word;
-      overflow-wrap: anywhere;
+
+      overflow-wrap: break-word;
+      hyphens: auto;
     }
 
-    /* Tidak ada judul khusus untuk setiap satwa */
-    .threat-article p strong {
-      font-weight: normal;
-      color: inherit;
+    /* Pembuka artikel */
+
+    .article-intro {
+      margin-bottom: 30px;
+      padding: 0 0 24px;
+      border-bottom: 1px solid #dce3d1;
     }
 
-    /* Penutup tetap sederhana, bukan kartu */
+    .article-intro .intro-label {
+      display: inline-block;
+      margin-bottom: 14px;
+
+      color: #587346;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .article-intro p {
+      margin-bottom: 0;
+    }
+
+    /* Dekorasi kecil, tanpa judul per satwa */
+
+    .paw-divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+
+      margin: 8px 0 28px;
+
+      color: #81966c;
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .paw-divider::before,
+    .paw-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #e0e6d8;
+    }
+
+    /* Bagian fakta menarik */
+
+    .animal-note {
+      margin: 34px 0;
+      padding: 18px 0 18px 18px;
+      border-left: 3px solid #a8bd8c;
+    }
+
+    .animal-note h2 {
+      margin: 0 0 10px;
+
+      color: var(--green-dark, #344a35);
+      font-size: 19px;
+      line-height: 1.6;
+    }
+
+    .animal-note p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    /* Penutup artikel */
+
     .article-ending {
       margin-top: 35px;
-      padding-top: 25px;
-      border-top: 1px solid var(--border, #dce3d1);
+      padding: 24px 0;
+
+      border-top: 1px solid #dce3d1;
+      border-bottom: 1px solid #dce3d1;
+    }
+
+    .article-ending h2 {
+      margin: 0 0 12px;
+
+      color: var(--green-dark, #344a35);
+      font-size: 21px;
+      line-height: 1.5;
     }
 
     .article-ending p {
-      margin-bottom: 14px;
+      margin: 0;
     }
+
+    /* Ajakan pelestarian */
 
     .page-end-cta {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 20px;
-      margin-top: 40px;
-      padding: 0;
-      border: 0;
-      border-radius: 0;
+      gap: 16px;
+
+      margin-top: 32px;
+      padding: 8px 0 0;
+
+      border: none;
       background: transparent;
       box-shadow: none;
     }
 
-    .page-end-cta > span {
-      font-size: 1.6rem;
+    .page-end-cta .cta-icon {
+      flex-shrink: 0;
+      font-size: 30px;
     }
 
     .page-end-cta div {
@@ -67,31 +162,103 @@
     }
 
     .page-end-cta h2 {
-      margin: 0 0 5px;
+      margin: 0 0 6px;
+
       color: var(--green-dark, #344a35);
-      font-size: 1.2rem;
+      font-size: 18px;
       line-height: 1.6;
     }
 
     .page-end-cta p {
       margin: 0;
+
       color: var(--text-soft, #626858);
-      font-size: 0.94rem;
+      font-size: 15px;
       line-height: 1.8;
       text-align: left;
     }
 
-    @media (max-width: 600px) {
+    .page-end-cta .pill-button {
+      flex-shrink: 0;
+    }
+
+    /* Catatan bawah */
+
+    .article-footnote {
+      margin-top: 30px;
+
+      color: #748268;
+      font-size: 13px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    /* ==========================================
+       TABLET
+    ========================================== */
+
+    @media (min-width: 601px) and (max-width: 1024px) {
       .threat-article {
-        width: 90%;
-        padding-top: 25px;
-        padding-bottom: 40px;
+        max-width: 720px;
+        padding: 32px 28px 50px;
       }
 
       .threat-article p {
-        font-size: 0.96rem;
+        font-size: 16px;
         line-height: 1.9;
-        margin-bottom: 22px;
+      }
+    }
+
+    /* ==========================================
+       HP
+    ========================================== */
+
+    @media (max-width: 600px) {
+      .threat-article {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 22px 40px;
+      }
+
+      .threat-article p {
+        font-size: 15.5px;
+        line-height: 1.85;
+        margin-bottom: 21px;
+      }
+
+      .article-intro {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+      }
+
+      .article-intro .intro-label {
+        font-size: 11px;
+      }
+
+      .paw-divider {
+        margin: 4px 0 23px;
+      }
+
+      .animal-note {
+        margin: 28px 0;
+        padding-left: 14px;
+      }
+
+      .animal-note h2 {
+        font-size: 18px;
+      }
+
+      .animal-note p {
+        font-size: 15px;
+      }
+
+      .article-ending {
+        margin-top: 28px;
+        padding: 20px 0;
+      }
+
+      .article-ending h2 {
+        font-size: 19px;
       }
 
       .page-end-cta {
@@ -101,6 +268,30 @@
 
       .page-end-cta div {
         flex-basis: calc(100% - 50px);
+      }
+
+      .page-end-cta h2 {
+        font-size: 17px;
+      }
+
+      .page-end-cta p {
+        font-size: 14px;
+      }
+    }
+
+    /* ==========================================
+       HP KECIL
+    ========================================== */
+
+    @media (max-width: 360px) {
+      .threat-article {
+        padding-right: 17px;
+        padding-left: 17px;
+      }
+
+      .threat-article p {
+        font-size: 15px;
+        line-height: 1.8;
       }
     }
   </style>
@@ -142,12 +333,25 @@
 
     <div class="banner-overlay">
       <p class="eyebrow">02 / PAHAMI ANCAMANNYA</p>
+
       <h1>MENGAPA SATWA-SATWA INI TERANCAM?</h1>
+
       <p>Memahami ancaman adalah langkah awal untuk ikut melindungi mereka.</p>
     </div>
   </div>
 
   <article id="ancaman" class="threat-article">
+
+    <div class="article-intro">
+      <span class="intro-label">🌿 RUANG JELAJAH SATWA</span>
+
+      <p>
+        Halo, Sahabat Satwa! 🐾 Yuk, kenali berbagai ancaman yang dihadapi
+        satwa liar. Dengan memahami kesulitan mereka, kita bisa belajar
+        mengapa hutan, laut, dan lingkungan yang sehat sangat penting
+        untuk kelangsungan hidup satwa.
+      </p>
+    </div>
 
     <p>
       Berbagai satwa menghadapi tekanan yang berbeda akibat aktivitas manusia.
@@ -180,6 +384,8 @@
       atau dipelihara.
     </p>
 
+    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
+
     <p>
       Di perairan, pari gergaji lancip berstatus Kritis
       (Critically Endangered) karena sering tertangkap jaring nelayan
@@ -204,6 +410,8 @@
       terancam oleh hilangnya habitat akibat pembukaan lahan pertanian,
       penebangan pohon, dan pembangunan wilayah.
     </p>
+
+    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
 
     <p>
       Monyet dare berkembang biak lambat karena betina baru melahirkan
@@ -234,6 +442,8 @@
       statusnya Rentan (VU) menurut IUCN Red List.
     </p>
 
+    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
+
     <p>
       Pecuk-ular asia turun dari Hampir Terancam (NT) pada 2004 menjadi
       Risiko Rendah (LC) pada 2024 karena populasinya membaik, meski
@@ -263,6 +473,8 @@
       perburuan, penebangan, dan degradasi habitat terjadi bersamaan.
     </p>
 
+    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
+
     <p>
       Elang alap shikra dapat terganggu oleh aktivitas manusia di dekat
       sarang, perubahan hutan atau lahan, dan penangkapan anak burung.
@@ -285,7 +497,18 @@
       keterancaman keduanya tidak boleh disamakan.
     </p>
 
+    <div class="animal-note">
+      <h2>🔎 Tahukah Kamu?</h2>
+
+      <p>
+        Menjaga habitat berarti membantu satwa menemukan tempat berlindung,
+        makanan, dan ruang untuk berkembang biak. 🌳
+      </p>
+    </div>
+
     <div class="article-ending">
+      <h2>🌏 Setiap Satwa Membutuhkan Rumah!</h2>
+
       <p>
         Secara keseluruhan, hilangnya habitat, perburuan, dan perdagangan
         ilegal menjadi ancaman bersama, sehingga upaya perlindungan dan
@@ -294,16 +517,23 @@
     </div>
 
     <div class="page-end-cta">
-      <span aria-hidden="true">💚</span>
+      <span class="cta-icon" aria-hidden="true">💚</span>
 
       <div>
         <h2>Pengetahuan perlu dilanjutkan dengan aksi.</h2>
-        <p>Lihat langkah sederhana untuk mendukung pelestarian satwa.</p>
+
+        <p>
+          Lihat langkah sederhana untuk mendukung pelestarian satwa.
+        </p>
       </div>
 
       <a class="pill-button" href="lestarikan.html">
         Yuk, lestarikan ↗
       </a>
+    </div>
+
+    <div class="article-footnote">
+      🐾 Kenali · Pahami · Lindungi
     </div>
 
   </article>
@@ -322,3 +552,4 @@
 
 </body>
 </html>
+```
