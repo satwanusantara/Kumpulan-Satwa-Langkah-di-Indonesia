@@ -9,64 +9,98 @@
 
   <link rel="stylesheet" href="style.css">
 
-  <!-- Penyesuaian khusus halaman pembahasan -->
   <style>
+    /* Artikel tanpa kartu-kartu */
     .threat-article {
-      width: min(900px, 90%);
+      width: min(900px, 88%);
       margin: 0 auto;
-      padding: 20px 0 55px;
+      padding: 35px 0 60px;
     }
 
     .threat-article p {
       margin: 0 0 25px;
       color: var(--text, #343a2e);
       font-size: 1rem;
-      line-height: 1.95;
-      text-align: left;
+      line-height: 2;
+      text-align: justify;
+      text-justify: inter-word;
       overflow-wrap: anywhere;
     }
 
+    /* Tidak ada judul khusus untuk setiap satwa */
     .threat-article p strong {
-      color: var(--green-dark, #344a35);
-      font-weight: 700;
+      font-weight: normal;
+      color: inherit;
     }
 
-    .threat-article .article-intro {
-      margin-bottom: 30px;
-      padding-bottom: 25px;
-      border-bottom: 1px solid var(--border, #dce3d1);
-    }
-
-    .threat-article .article-note {
+    /* Penutup tetap sederhana, bukan kartu */
+    .article-ending {
       margin-top: 35px;
-      padding: 22px 25px;
-      border-left: 4px solid var(--olive, #858653);
-      border-radius: 0 12px 12px 0;
-      background: var(--green-light, #e9efdf);
+      padding-top: 25px;
+      border-top: 1px solid var(--border, #dce3d1);
     }
 
-    .threat-article .article-note p {
-      margin-bottom: 0;
+    .article-ending p {
+      margin-bottom: 14px;
     }
 
-    .threat-article .page-end-cta {
-      margin-top: 45px;
+    .page-end-cta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 40px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .page-end-cta > span {
+      font-size: 1.6rem;
+    }
+
+    .page-end-cta div {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .page-end-cta h2 {
+      margin: 0 0 5px;
+      color: var(--green-dark, #344a35);
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    .page-end-cta p {
+      margin: 0;
+      color: var(--text-soft, #626858);
+      font-size: 0.94rem;
+      line-height: 1.8;
+      text-align: left;
     }
 
     @media (max-width: 600px) {
       .threat-article {
         width: 90%;
-        padding-top: 10px;
+        padding-top: 25px;
+        padding-bottom: 40px;
       }
 
       .threat-article p {
         font-size: 0.96rem;
-        line-height: 1.85;
+        line-height: 1.9;
         margin-bottom: 22px;
       }
 
-      .threat-article .article-note {
-        padding: 18px;
+      .page-end-cta {
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .page-end-cta div {
+        flex-basis: calc(100% - 50px);
       }
     }
   </style>
@@ -108,36 +142,22 @@
 
     <div class="banner-overlay">
       <p class="eyebrow">02 / PAHAMI ANCAMANNYA</p>
-
       <h1>MENGAPA SATWA-SATWA INI TERANCAM?</h1>
-
       <p>Memahami ancaman adalah langkah awal untuk ikut melindungi mereka.</p>
     </div>
   </div>
 
-  <section class="page-intro compact-intro">
-    <span class="section-kicker">✦ HAL YANG PERLU KITA PAHAMI ✦</span>
-
-    <h2>Rumah mereka perlu dijaga. 🌳</h2>
-
-    <p>
-      Berbagai satwa menghadapi tekanan yang berbeda. Berikut pembahasan
-      dari data yang sudah ada di website-mu.
-    </p>
-  </section>
-
   <article id="ancaman" class="threat-article">
 
-    <div class="article-intro">
-      <p>
-        <strong>Gambaran Umum.</strong>
-        Satwa liar di Indonesia dan sekitarnya saat ini menghadapi tekanan
-        besar akibat aktivitas manusia.
-      </p>
-    </div>
+    <p>
+      Berbagai satwa menghadapi tekanan yang berbeda akibat aktivitas manusia.
+      Kerusakan habitat, perburuan, dan perdagangan satwa liar menjadi beberapa
+      ancaman yang dapat memengaruhi kelangsungan hidup mereka. Satwa liar di
+      Indonesia dan sekitarnya saat ini menghadapi tekanan besar akibat
+      aktivitas manusia.
+    </p>
 
     <p>
-      <strong>Anjing Ajag.</strong>
       Menurut IUCN, populasi ajag dewasa di habitat alaminya diperkirakan
       tidak lebih dari 2.500 ekor dan terus menurun. Penyebabnya adalah
       berkurangnya habitat dan populasi mangsa, serta perburuan karena
@@ -146,14 +166,12 @@
     </p>
 
     <p>
-      <strong>Binturong.</strong>
       Binturong terancam punah karena diburu untuk diambil kulit, daging,
       dan bagian tubuh lainnya yang dipercaya berkhasiat, selain karena
       perdagangan ilegal, mitos yang keliru, dan hilangnya habitat.
     </p>
 
     <p>
-      <strong>Kucing Kuwuk.</strong>
       Kucing kuwuk masuk kategori Risiko Rendah (Least Concern) menurut
       IUCN Red List. Meski begitu, populasinya di beberapa daerah menurun
       drastis akibat perburuan dan perdagangan ilegal. Banyak orang
@@ -163,21 +181,18 @@
     </p>
 
     <p>
-      <strong>Pari Gergaji Lancip.</strong>
       Di perairan, pari gergaji lancip berstatus Kritis
       (Critically Endangered) karena sering tertangkap jaring nelayan
       dan kehilangan habitat di pesisir dan muara.
     </p>
 
     <p>
-      <strong>Duyung.</strong>
       Duyung juga terancam oleh perburuan daging, kulit, lemak, tulang,
       dan giginya. Mitos tentang khasiat air mata duyung ikut mendorong
       perburuan, sementara kerusakan padang lamun memperparah keadaan.
     </p>
 
     <p>
-      <strong>Codot Talaud.</strong>
       Codot talaud menghadapi fragmentasi hutan akibat pemanenan kayu
       dan perburuan untuk pangan dan obat. Kelelawar pemakan buah memang
       lazim dijual di pasar tradisional Sulawesi, dan hingga kini belum
@@ -185,18 +200,12 @@
     </p>
 
     <p>
-      <strong>Gambaran Umum.</strong>
-      Ancaman serupa dialami berbagai satwa lain.
+      Ancaman serupa dialami berbagai satwa lain. Namdur jambul-emas
+      terancam oleh hilangnya habitat akibat pembukaan lahan pertanian,
+      penebangan pohon, dan pembangunan wilayah.
     </p>
 
     <p>
-      <strong>Namdur Jambul-Emas.</strong>
-      Namdur jambul-emas terancam oleh hilangnya habitat akibat pembukaan
-      lahan pertanian, penebangan pohon, dan pembangunan wilayah.
-    </p>
-
-    <p>
-      <strong>Monyet Dare.</strong>
       Monyet dare berkembang biak lambat karena betina baru melahirkan
       pada usia sekitar 5 tahun dan hanya satu anak per kelahiran.
       Alih fungsi lahan dan kerusakan hutan Sulawesi, termasuk di
@@ -205,21 +214,18 @@
     </p>
 
     <p>
-      <strong>Kodok Merah.</strong>
       Kodok merah sangat bergantung pada lingkungan yang stabil. Ia
       terancam pembalakan liar, alih fungsi lahan, perubahan iklim,
       polusi air dari pertanian, dan penyakit jamur chytridiomycosis.
     </p>
 
     <p>
-      <strong>Rusa Bawean.</strong>
       Rusa Bawean terancam oleh kerusakan habitat akibat penebangan liar,
       perburuan liar, dan gangguan anjing liar. Ia juga rentan terhadap
       perubahan lingkungan karena hanya hidup alami di Pulau Bawean.
     </p>
 
     <p>
-      <strong>Kareo Talaud.</strong>
       Burung kareo talaud diperkirakan berjumlah sekitar 2.350–9.560
       ekor di Karakelang dan mungkin ada di pulau sekitarnya. Dua area
       perlindungannya seluas sekitar 21.800 hektar tidak dikelola dengan
@@ -229,7 +235,6 @@
     </p>
 
     <p>
-      <strong>Pecuk-Ular Asia.</strong>
       Pecuk-ular asia turun dari Hampir Terancam (NT) pada 2004 menjadi
       Risiko Rendah (LC) pada 2024 karena populasinya membaik, meski
       dulu terancam konversi hutan, kerusakan perairan, perburuan,
@@ -237,28 +242,21 @@
     </p>
 
     <p>
-      <strong>Gambaran Umum.</strong>
-      Beberapa satwa lain juga menghadapi tekanan serupa.
+      Beberapa satwa lain juga menghadapi tekanan serupa. Cekakak hutan
+      melayu berstatus Hampir Terancam (NT) karena hanya hidup di hutan
+      Greater Sunda yang deforestasinya cepat. Penurunan populasinya
+      diduga sejalan dengan hilangnya hutan, dan bisa diperparah
+      fragmentasi habitat serta pencemaran sungai yang belum terkonfirmasi
+      sebagai ancaman.
     </p>
 
     <p>
-      <strong>Cekakak Hutan Melayu.</strong>
-      Cekakak hutan melayu berstatus Hampir Terancam (NT) karena hanya
-      hidup di hutan Greater Sunda yang deforestasinya cepat. Penurunan
-      populasinya diduga sejalan dengan hilangnya hutan, dan bisa
-      diperparah fragmentasi habitat serta pencemaran sungai yang
-      belum terkonfirmasi sebagai ancaman.
-    </p>
-
-    <p>
-      <strong>Kuskus Talaud.</strong>
       Kuskus talaud makin sedikit karena diburu untuk dimakan atau dijual
       diam-diam, dan hutannya menyempit akibat penebangan untuk kebun,
       rumah, dan kayu bakar.
     </p>
 
     <p>
-      <strong>Maleo Beo.</strong>
       Maleo beo berstatus Risiko Rendah (LC) karena sebarannya sangat luas.
       Namun masyarakat di sekitar Pegunungan Arfak memanfaatkan dagingnya,
       dan kerusakan hutan Papua yang meningkat dapat berdampak bila
@@ -266,47 +264,37 @@
     </p>
 
     <p>
-      <strong>Elang Alap Shikra.</strong>
       Elang alap shikra dapat terganggu oleh aktivitas manusia di dekat
       sarang, perubahan hutan atau lahan, dan penangkapan anak burung.
     </p>
 
     <p>
-      <strong>Kucing Tutul.</strong>
       Kucing tutul berstatus Risiko Rendah (LC) menurut IUCN. Namun
       satwa ini dilindungi hukum di Indonesia karena populasinya menurun
       akibat hilangnya habitat dan perburuan yang tidak berkelanjutan.
     </p>
 
     <p>
-      <strong>Burung Nuri.</strong>
       Burung nuri terancam oleh penebangan hutan, perburuan liar,
       dan perdagangan ilegal.
     </p>
 
     <p>
-      <strong>Nuri Raja Sayap-Kuning.</strong>
       Nuri raja sayap kuning (Alisterus chloropterus) berbeda dengan
       kakatua jambul kuning (Cacatua sulphurea), sehingga status
       keterancaman keduanya tidak boleh disamakan.
     </p>
 
-    <p>
-      <strong>Kesimpulan.</strong>
-      Secara keseluruhan, hilangnya habitat, perburuan, dan perdagangan
-      ilegal menjadi ancaman bersama, sehingga upaya perlindungan dan
-      pelestarian sangat diperlukan.
-    </p>
-
-    <aside class="article-note">
+    <div class="article-ending">
       <p>
-        <strong>Pengetahuan perlu dilanjutkan dengan aksi.</strong>
-        Lihat langkah sederhana untuk mendukung pelestarian satwa.
+        Secara keseluruhan, hilangnya habitat, perburuan, dan perdagangan
+        ilegal menjadi ancaman bersama, sehingga upaya perlindungan dan
+        pelestarian sangat diperlukan.
       </p>
-    </aside>
+    </div>
 
     <div class="page-end-cta">
-      <span>💚</span>
+      <span aria-hidden="true">💚</span>
 
       <div>
         <h2>Pengetahuan perlu dilanjutkan dengan aksi.</h2>
