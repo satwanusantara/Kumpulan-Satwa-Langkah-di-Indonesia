@@ -1,10 +1,10 @@
-```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#344a35">
+  <meta name="description" content="Pahami berbagai ancaman yang dihadapi satwa liar Indonesia, mulai dari kerusakan habitat hingga perdagangan ilegal.">
 
   <title>Mengapa Satwa-Satwa Ini Terancam? | Satwa Nusantara</title>
 
@@ -13,52 +13,54 @@
   <style>
     /* ==========================================
        ARTIKEL SATWA NUSANTARA
-       Tata letak rapi untuk laptop, tablet, dan HP
+       Responsif: laptop, tablet, dan HP
     ========================================== */
 
     .threat-article {
       width: 100%;
       max-width: 760px;
       margin: 0 auto;
-      padding: 38px 24px 60px;
+      padding: clamp(24px, 5vw, 40px) clamp(18px, 4vw, 28px) clamp(40px, 7vw, 64px);
+      box-sizing: border-box;
+      min-width: 0;
+      overflow-x: hidden;
+    }
+
+    .threat-article *,
+    .threat-article *::before,
+    .threat-article *::after {
       box-sizing: border-box;
     }
 
-    /* Paragraf artikel */
-
-    .threat-article p {
-      margin: 0 0 24px;
-      padding: 0;
-
-      color: var(--text, #343a2e);
-
-      font-family: inherit;
-      font-size: 17px;
-      font-weight: 400;
-
-      line-height: 1.9;
-      letter-spacing: 0;
-      word-spacing: normal;
-
-      text-align: justify;
-      text-justify: inter-word;
-
-      overflow-wrap: break-word;
-      hyphens: auto;
+    .threat-article img {
+      max-width: 100%;
+      height: auto;
     }
 
-    /* Pembuka artikel */
+    /* Paragraf utama */
+    .threat-article p {
+      margin: 0 0 1.4em;
+      padding: 0;
+      color: var(--text, #343a2e);
+      font-family: inherit;
+      font-size: clamp(15px, 1.2vw + 12px, 17px);
+      font-weight: 400;
+      line-height: 1.9;
+      text-align: left;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
 
+    /* Pembuka */
     .article-intro {
-      margin-bottom: 30px;
-      padding: 0 0 24px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
       border-bottom: 1px solid #dce3d1;
     }
 
     .article-intro .intro-label {
       display: inline-block;
-      margin-bottom: 14px;
-
+      margin-bottom: 12px;
       color: #587346;
       font-size: 12px;
       font-weight: 800;
@@ -69,65 +71,37 @@
       margin-bottom: 0;
     }
 
-    /* Dekorasi kecil, tanpa judul per satwa */
-
-    .paw-divider {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-
-      margin: 8px 0 28px;
-
-      color: #81966c;
-      font-size: 15px;
-      line-height: 1;
-    }
-
-    .paw-divider::before,
-    .paw-divider::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: #e0e6d8;
-    }
-
-    /* Bagian fakta menarik */
-
+    /* Kotak "Tahukah Kamu" */
     .animal-note {
       margin: 34px 0;
-      padding: 18px 0 18px 18px;
+      padding: 16px 0 16px 18px;
       border-left: 3px solid #a8bd8c;
     }
 
     .animal-note h2 {
-      margin: 0 0 10px;
-
+      margin: 0 0 8px;
       color: var(--green-dark, #344a35);
-      font-size: 19px;
-      line-height: 1.6;
+      font-size: clamp(17px, 2vw + 12px, 19px);
+      line-height: 1.5;
     }
 
     .animal-note p {
       margin: 0;
-      font-size: 16px;
-      line-height: 1.9;
+      font-size: clamp(14.5px, 1vw + 12px, 16px);
     }
 
-    /* Penutup artikel */
-
+    /* Penutup */
     .article-ending {
-      margin-top: 35px;
-      padding: 24px 0;
-
+      margin-top: 34px;
+      padding: 22px 0;
       border-top: 1px solid #dce3d1;
       border-bottom: 1px solid #dce3d1;
     }
 
     .article-ending h2 {
-      margin: 0 0 12px;
-
+      margin: 0 0 10px;
       color: var(--green-dark, #344a35);
-      font-size: 21px;
+      font-size: clamp(18px, 2vw + 13px, 21px);
       line-height: 1.5;
     }
 
@@ -135,47 +109,38 @@
       margin: 0;
     }
 
-    /* Ajakan pelestarian */
-
+    /* Ajakan */
     .page-end-cta {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 16px;
-
+      gap: 14px 16px;
       margin-top: 32px;
-      padding: 8px 0 0;
-
-      border: none;
-      background: transparent;
-      box-shadow: none;
     }
 
     .page-end-cta .cta-icon {
       flex-shrink: 0;
       font-size: 30px;
+      line-height: 1;
     }
 
-    .page-end-cta div {
-      flex: 1;
-      min-width: 180px;
+    .page-end-cta > div {
+      flex: 1 1 200px;
+      min-width: 0;
     }
 
     .page-end-cta h2 {
       margin: 0 0 6px;
-
       color: var(--green-dark, #344a35);
-      font-size: 18px;
-      line-height: 1.6;
+      font-size: clamp(16px, 1.5vw + 12px, 18px);
+      line-height: 1.5;
     }
 
     .page-end-cta p {
       margin: 0;
-
       color: var(--text-soft, #626858);
       font-size: 15px;
-      line-height: 1.8;
-      text-align: left;
+      line-height: 1.7;
     }
 
     .page-end-cta .pill-button {
@@ -183,114 +148,55 @@
     }
 
     /* Catatan bawah */
-
     .article-footnote {
       margin-top: 30px;
-
       color: #748268;
       font-size: 13px;
       line-height: 1.8;
       text-align: center;
     }
 
-    /* ==========================================
-       TABLET
-    ========================================== */
-
-    @media (min-width: 601px) and (max-width: 1024px) {
-      .threat-article {
-        max-width: 720px;
-        padding: 32px 28px 50px;
+    /* Layar lebar: teks rata kanan-kiri */
+    @media (min-width: 768px) {
+      .threat-article p {
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
       }
 
-      .threat-article p {
-        font-size: 16px;
-        line-height: 1.9;
+      .page-end-cta p,
+      .article-intro p {
+        text-align: left;
+        hyphens: none;
       }
     }
 
-    /* ==========================================
-       HP
-    ========================================== */
-
+    /* HP */
     @media (max-width: 600px) {
-      .threat-article {
-        width: 100%;
-        max-width: 100%;
-        padding: 25px 22px 40px;
-      }
-
-      .threat-article p {
-        font-size: 15.5px;
-        line-height: 1.85;
-        margin-bottom: 21px;
-      }
-
-      .article-intro {
-        margin-bottom: 25px;
-        padding-bottom: 20px;
+      .animal-note {
+        margin: 28px 0;
+        padding-left: 14px;
       }
 
       .article-intro .intro-label {
         font-size: 11px;
       }
 
-      .paw-divider {
-        margin: 4px 0 23px;
-      }
-
-      .animal-note {
-        margin: 28px 0;
-        padding-left: 14px;
-      }
-
-      .animal-note h2 {
-        font-size: 18px;
-      }
-
-      .animal-note p {
-        font-size: 15px;
-      }
-
-      .article-ending {
-        margin-top: 28px;
-        padding: 20px 0;
-      }
-
-      .article-ending h2 {
-        font-size: 19px;
-      }
-
       .page-end-cta {
+        flex-direction: column;
         align-items: flex-start;
-        gap: 12px;
       }
 
-      .page-end-cta div {
-        flex-basis: calc(100% - 50px);
-      }
-
-      .page-end-cta h2 {
-        font-size: 17px;
-      }
-
-      .page-end-cta p {
-        font-size: 14px;
+      .page-end-cta .pill-button {
+        width: 100%;
+        text-align: center;
       }
     }
 
-    /* ==========================================
-       HP KECIL
-    ========================================== */
-
+    /* HP kecil */
     @media (max-width: 360px) {
-      .threat-article {
-        padding-right: 17px;
-        padding-left: 17px;
-      }
-
       .threat-article p {
-        font-size: 15px;
         line-height: 1.8;
       }
     }
@@ -313,9 +219,7 @@
   <nav aria-label="Navigasi utama">
     <a class="nav-link" href="index.html">Beranda</a>
     <a class="nav-link" href="satwa.html">20 Kumpulan Satwa</a>
-    <a class="nav-link active" href="pembahasan.html" aria-current="page">
-      Mengapa Terancam?
-    </a>
+    <a class="nav-link active" href="pembahasan.html" aria-current="page">Mengapa Terancam?</a>
     <a class="nav-link" href="lestarikan.html">Yuk Lestarikan</a>
     <a class="nav-link" href="fakta.html">Fakta &amp; Bacaan</a>
   </nav>
@@ -333,9 +237,7 @@
 
     <div class="banner-overlay">
       <p class="eyebrow">02 / PAHAMI ANCAMANNYA</p>
-
       <h1>MENGAPA SATWA-SATWA INI TERANCAM?</h1>
-
       <p>Memahami ancaman adalah langkah awal untuk ikut melindungi mereka.</p>
     </div>
   </div>
@@ -344,7 +246,6 @@
 
     <div class="article-intro">
       <span class="intro-label">🌿 RUANG JELAJAH SATWA</span>
-
       <p>
         Halo, Sahabat Satwa! 🐾 Yuk, kenali berbagai ancaman yang dihadapi
         satwa liar. Dengan memahami kesulitan mereka, kita bisa belajar
@@ -362,144 +263,85 @@
     </p>
 
     <p>
-      Menurut IUCN, populasi ajag dewasa di habitat alaminya diperkirakan
-      tidak lebih dari 2.500 ekor dan terus menurun. Penyebabnya adalah
-      berkurangnya habitat dan populasi mangsa, serta perburuan karena
-      kematian ternak yang diduga disebabkan ajag. Berdasarkan Peraturan
-      Menteri LHK No. P20 Tahun 2018, ajag termasuk satwa dilindungi di Indonesia.
-    </p>
-
-    <p>
-      Binturong terancam punah karena diburu untuk diambil kulit, daging,
-      dan bagian tubuh lainnya yang dipercaya berkhasiat, selain karena
-      perdagangan ilegal, mitos yang keliru, dan hilangnya habitat.
-    </p>
-
-    <p>
-      Kucing kuwuk masuk kategori Risiko Rendah (Least Concern) menurut
-      IUCN Red List. Meski begitu, populasinya di beberapa daerah menurun
-      drastis akibat perburuan dan perdagangan ilegal. Banyak orang
-      mengira hewan ini cocok dijadikan peliharaan, padahal kucing ini
-      dilindungi undang-undang dan tidak boleh ditangkap, diperdagangkan,
+      Menurut IUCN, populasi ajag dewasa di habitat alaminya diperkirakan tidak
+      lebih dari 2.500 ekor dan terus menurun. Penyebabnya adalah berkurangnya
+      habitat dan populasi mangsa, serta perburuan karena kematian ternak yang
+      diduga disebabkan ajag. Berdasarkan Peraturan Menteri LHK No. P20 Tahun
+      2018, ajag termasuk satwa dilindungi di Indonesia. Binturong pun terancam
+      punah karena diburu untuk diambil kulit, daging, dan bagian tubuh lainnya
+      yang dipercaya berkhasiat, selain karena perdagangan ilegal, mitos yang
+      keliru, dan hilangnya habitat. Kucing kuwuk masuk kategori Risiko Rendah
+      (Least Concern) menurut IUCN Red List. Meski begitu, populasinya di
+      beberapa daerah menurun drastis akibat perburuan dan perdagangan ilegal.
+      Banyak orang mengira hewan ini cocok dijadikan peliharaan, padahal kucing
+      ini dilindungi undang-undang dan tidak boleh ditangkap, diperdagangkan,
       atau dipelihara.
     </p>
 
-    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
-
     <p>
-      Di perairan, pari gergaji lancip berstatus Kritis
-      (Critically Endangered) karena sering tertangkap jaring nelayan
-      dan kehilangan habitat di pesisir dan muara.
+      Di perairan, pari gergaji lancip berstatus Kritis (Critically Endangered)
+      karena sering tertangkap jaring nelayan dan kehilangan habitat di pesisir
+      dan muara. Duyung juga terancam oleh perburuan daging, kulit, lemak,
+      tulang, dan giginya. Mitos tentang khasiat air mata duyung ikut mendorong
+      perburuan, sementara kerusakan padang lamun memperparah keadaan. Di darat,
+      codot talaud menghadapi fragmentasi hutan akibat pemanenan kayu dan
+      perburuan untuk pangan dan obat. Kelelawar pemakan buah memang lazim dijual
+      di pasar tradisional Sulawesi, dan hingga kini belum ada data terbaru
+      tentang jumlah codot talaud yang tersisa. Ancaman serupa dialami berbagai
+      satwa lain. Namdur jambul-emas terancam oleh hilangnya habitat akibat
+      pembukaan lahan pertanian, penebangan pohon, dan pembangunan wilayah.
     </p>
 
     <p>
-      Duyung juga terancam oleh perburuan daging, kulit, lemak, tulang,
-      dan giginya. Mitos tentang khasiat air mata duyung ikut mendorong
-      perburuan, sementara kerusakan padang lamun memperparah keadaan.
+      Monyet dare berkembang biak lambat karena betina baru melahirkan pada usia
+      sekitar 5 tahun dan hanya satu anak per kelahiran. Alih fungsi lahan dan
+      kerusakan hutan Sulawesi, termasuk di Karaenta dan Taman Nasional
+      Bantimurung Bulusaraung, mengurangi ruang hidupnya. Kodok merah sangat
+      bergantung pada lingkungan yang stabil. Ia terancam pembalakan liar, alih
+      fungsi lahan, perubahan iklim, polusi air dari pertanian, dan penyakit
+      jamur chytridiomycosis. Rusa Bawean terancam oleh kerusakan habitat akibat
+      penebangan liar, perburuan liar, dan gangguan anjing liar. Ia juga rentan
+      terhadap perubahan lingkungan karena hanya hidup alami di Pulau Bawean.
+      Burung kareo talaud diperkirakan berjumlah sekitar 2.350–9.560 ekor di
+      Karakelang dan mungkin ada di pulau sekitarnya. Dua area perlindungannya
+      seluas sekitar 21.800 hektar tidak dikelola dengan baik dan terancam oleh
+      perluasan lahan pertanian, penebangan liar, kebakaran hutan, serta
+      penangkapan untuk dimakan. Karena itu statusnya Rentan (VU) menurut IUCN
+      Red List.
     </p>
 
     <p>
-      Codot talaud menghadapi fragmentasi hutan akibat pemanenan kayu
-      dan perburuan untuk pangan dan obat. Kelelawar pemakan buah memang
-      lazim dijual di pasar tradisional Sulawesi, dan hingga kini belum
-      ada data terbaru tentang jumlah codot talaud yang tersisa.
-    </p>
-
-    <p>
-      Ancaman serupa dialami berbagai satwa lain. Namdur jambul-emas
-      terancam oleh hilangnya habitat akibat pembukaan lahan pertanian,
-      penebangan pohon, dan pembangunan wilayah.
-    </p>
-
-    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
-
-    <p>
-      Monyet dare berkembang biak lambat karena betina baru melahirkan
-      pada usia sekitar 5 tahun dan hanya satu anak per kelahiran.
-      Alih fungsi lahan dan kerusakan hutan Sulawesi, termasuk di
-      Karaenta dan Taman Nasional Bantimurung Bulusaraung, mengurangi
-      ruang hidupnya.
-    </p>
-
-    <p>
-      Kodok merah sangat bergantung pada lingkungan yang stabil. Ia
-      terancam pembalakan liar, alih fungsi lahan, perubahan iklim,
-      polusi air dari pertanian, dan penyakit jamur chytridiomycosis.
-    </p>
-
-    <p>
-      Rusa Bawean terancam oleh kerusakan habitat akibat penebangan liar,
-      perburuan liar, dan gangguan anjing liar. Ia juga rentan terhadap
-      perubahan lingkungan karena hanya hidup alami di Pulau Bawean.
-    </p>
-
-    <p>
-      Burung kareo talaud diperkirakan berjumlah sekitar 2.350–9.560
-      ekor di Karakelang dan mungkin ada di pulau sekitarnya. Dua area
-      perlindungannya seluas sekitar 21.800 hektar tidak dikelola dengan
-      baik dan terancam oleh perluasan lahan pertanian, penebangan liar,
-      kebakaran hutan, serta penangkapan untuk dimakan. Karena itu
-      statusnya Rentan (VU) menurut IUCN Red List.
-    </p>
-
-    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
-
-    <p>
-      Pecuk-ular asia turun dari Hampir Terancam (NT) pada 2004 menjadi
-      Risiko Rendah (LC) pada 2024 karena populasinya membaik, meski
-      dulu terancam konversi hutan, kerusakan perairan, perburuan,
-      dan pencurian telur.
-    </p>
-
-    <p>
-      Beberapa satwa lain juga menghadapi tekanan serupa. Cekakak hutan
-      melayu berstatus Hampir Terancam (NT) karena hanya hidup di hutan
-      Greater Sunda yang deforestasinya cepat. Penurunan populasinya
-      diduga sejalan dengan hilangnya hutan, dan bisa diperparah
+      Tidak semua kabar suram. Pecuk-ular asia turun dari Hampir Terancam (NT)
+      pada 2004 menjadi Risiko Rendah (LC) pada 2024 karena populasinya membaik,
+      meski dulu terancam konversi hutan, kerusakan perairan, perburuan, dan
+      pencurian telur. Namun beberapa satwa lain masih menghadapi tekanan
+      serupa. Cekakak hutan melayu berstatus Hampir Terancam (NT) karena hanya
+      hidup di hutan Greater Sunda yang deforestasinya cepat. Penurunan
+      populasinya diduga sejalan dengan hilangnya hutan, dan bisa diperparah
       fragmentasi habitat serta pencemaran sungai yang belum terkonfirmasi
-      sebagai ancaman.
+      sebagai ancaman. Kuskus talaud makin sedikit karena diburu untuk dimakan
+      atau dijual diam-diam, dan hutannya menyempit akibat penebangan untuk
+      kebun, rumah, dan kayu bakar. Maleo beo berstatus Risiko Rendah (LC)
+      karena sebarannya sangat luas. Namun masyarakat di sekitar Pegunungan Arfak
+      memanfaatkan dagingnya, dan kerusakan hutan Papua yang meningkat dapat
+      berdampak bila perburuan, penebangan, dan degradasi habitat terjadi
+      bersamaan.
     </p>
 
     <p>
-      Kuskus talaud makin sedikit karena diburu untuk dimakan atau dijual
-      diam-diam, dan hutannya menyempit akibat penebangan untuk kebun,
-      rumah, dan kayu bakar.
-    </p>
-
-    <p>
-      Maleo beo berstatus Risiko Rendah (LC) karena sebarannya sangat luas.
-      Namun masyarakat di sekitar Pegunungan Arfak memanfaatkan dagingnya,
-      dan kerusakan hutan Papua yang meningkat dapat berdampak bila
-      perburuan, penebangan, dan degradasi habitat terjadi bersamaan.
-    </p>
-
-    <div class="paw-divider" aria-hidden="true">🐾 ✿ 🐾</div>
-
-    <p>
-      Elang alap shikra dapat terganggu oleh aktivitas manusia di dekat
-      sarang, perubahan hutan atau lahan, dan penangkapan anak burung.
-    </p>
-
-    <p>
-      Kucing tutul berstatus Risiko Rendah (LC) menurut IUCN. Namun
-      satwa ini dilindungi hukum di Indonesia karena populasinya menurun
-      akibat hilangnya habitat dan perburuan yang tidak berkelanjutan.
-    </p>
-
-    <p>
-      Burung nuri terancam oleh penebangan hutan, perburuan liar,
-      dan perdagangan ilegal.
-    </p>
-
-    <p>
-      Nuri raja sayap kuning (Alisterus chloropterus) berbeda dengan
-      kakatua jambul kuning (Cacatua sulphurea), sehingga status
-      keterancaman keduanya tidak boleh disamakan.
+      Satwa pemangsa dan burung juga tidak luput dari gangguan. Elang alap shikra
+      dapat terganggu oleh aktivitas manusia di dekat sarang, perubahan hutan
+      atau lahan, dan penangkapan anak burung. Kucing tutul berstatus Risiko
+      Rendah (LC) menurut IUCN. Namun satwa ini dilindungi hukum di Indonesia
+      karena populasinya menurun akibat hilangnya habitat dan perburuan yang
+      tidak berkelanjutan. Burung nuri terancam oleh penebangan hutan, perburuan
+      liar, dan perdagangan ilegal. Perlu dicatat bahwa nuri raja sayap kuning
+      (Alisterus chloropterus) berbeda dengan kakatua jambul kuning (Cacatua
+      sulphurea), sehingga status keterancaman keduanya tidak boleh disamakan.
     </p>
 
     <div class="animal-note">
       <h2>🔎 Tahukah Kamu?</h2>
-
       <p>
         Menjaga habitat berarti membantu satwa menemukan tempat berlindung,
         makanan, dan ruang untuk berkembang biak. 🌳
@@ -508,7 +350,6 @@
 
     <div class="article-ending">
       <h2>🌏 Setiap Satwa Membutuhkan Rumah!</h2>
-
       <p>
         Secara keseluruhan, hilangnya habitat, perburuan, dan perdagangan
         ilegal menjadi ancaman bersama, sehingga upaya perlindungan dan
@@ -521,15 +362,10 @@
 
       <div>
         <h2>Pengetahuan perlu dilanjutkan dengan aksi.</h2>
-
-        <p>
-          Lihat langkah sederhana untuk mendukung pelestarian satwa.
-        </p>
+        <p>Lihat langkah sederhana untuk mendukung pelestarian satwa.</p>
       </div>
 
-      <a class="pill-button" href="lestarikan.html">
-        Yuk, lestarikan ↗
-      </a>
+      <a class="pill-button" href="lestarikan.html">Yuk, lestarikan ↗</a>
     </div>
 
     <div class="article-footnote">
@@ -552,4 +388,3 @@
 
 </body>
 </html>
-```
