@@ -1264,3 +1264,41 @@ main {
     animation-duration: .01ms !important;
   }
 }
+
+/* PERBAIKAN TATA LETAK FOTO BERANDA */
+@media (min-width: 701px) {
+  .home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .92fr);
+    align-items: center;
+  }
+
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  .hero-image-wrap {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+/* TAMPILAN HP */
+@media (max-width: 700px) {
+  .home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-copy,
+  .hero-image-wrap {
+    grid-column: 1;
+    grid-row: auto;
+    min-width: 0;
+    width: 100%;
+  }
+}
